@@ -38,20 +38,11 @@
         <locale name="admin.types.news.list">
 <de><![CDATA[Newsliste]]></de>
         </locale>
-        <locale name="admin.types.news.list.desc">
-<de><![CDATA[Newsliste]]></de>
-        </locale>
         <locale name="admin.types.news.entry">
 <de><![CDATA[News-Eintrag]]></de>
         </locale>
-        <locale name="admin.types.news.entry.desc">
-<de><![CDATA[Neuigkeiten]]></de>
-        </locale>
         <locale name="admin.types.news.article">
 <de><![CDATA[News-Artikel]]></de>
-        </locale>
-        <locale name="admin.types.news.article.desc">
-<de><![CDATA[Artikel-Seitentyp für redaktionelle News-Detailseiten]]></de>
         </locale>
 
 <!-- Site list settings -->
@@ -92,9 +83,6 @@
         </locale>
 
 <!-- show date -->
-        <locale name="list.showTime">
-<de><![CDATA[Datum anzeigen]]></de>
-        </locale>
 
 <!-- Site entry settings -->
         <locale name="quiqqer.news.entry.settings.title">
@@ -167,51 +155,11 @@
 <de><![CDATA[Ausgeblendet]]></de>
         </locale>
 
-        <locale name="settings.title">
-<de><![CDATA[Neuigkeiten]]></de>
-        </locale>
-
-        <locale name="settings.further_news.title">
-<de><![CDATA[Weitere Neuigkeiten Einstellungen]]></de>
-        </locale>
-
-        <locale name="settings.further_news.amount.text">
-<de><![CDATA[Anzahl weiterer News]]></de>
-        </locale>
-
-        <locale name="settings.further_news.amount.description">
-<de>
-                <![CDATA[Die Anzahl weiterer Nachrichten, die unten auf der Seite vor und nach der aktuellen Nachricht angezeigt werden.]]></de>
-        </locale>
-
-        <locale name="settings.further_news.show_date.text">
-<de><![CDATA[Datum vor der Neuigkeit anzeigen]]></de>
-        </locale>
-
-        <locale name="settings.further_news.show_time.text">
-<de><![CDATA[Uhrzeit vor der Neuigkeit anzeigen]]></de>
-        </locale>
-
-        <locale name="list.news.by">
-<de><![CDATA[von]]></de>
-        </locale>
-        <locale name="list.news.on">
-<de><![CDATA[am]]></de>
-        </locale>
-        <locale name="list.more">
-<de><![CDATA[mehr]]></de>
-        </locale>
         <locale name="entry.news.by">
 <de><![CDATA[von]]></de>
         </locale>
         <locale name="entry.news.on">
 <de><![CDATA[am]]></de>
-        </locale>
-        <locale name="entry.news.prev">
-<de><![CDATA[voriger Beitrag]]></de>
-        </locale>
-        <locale name="entry.news.next">
-<de><![CDATA[nächster Beitrag]]></de>
         </locale>
 
         <locale name="news.settings.title">
@@ -220,13 +168,6 @@
 
         <locale name="news.settings.entries.more.title">
 <de><![CDATA[Weitere News-Einträge]]></de>
-        </locale>
-
-        <locale name="news.settings.entries.more.disabled.text">
-<de><![CDATA[Keine weiteren News-Einträge anzeigen]]></de>
-        </locale>
-        <locale name="news.settings.entries.more.disabled.description">
-<de><![CDATA[Es wird keine Navigation für weitere News-Einträge unter diesem News-Eintrag angezeigt.]]></de>
         </locale>
 
         <locale name="news.settings.article.title">
@@ -435,21 +376,6 @@
         <locale name="quiqqer.news.settings.guestAuthor.name">
 <de><![CDATA[Name]]></de>
         </locale>
-        <locale name="sheet.first.page">
-<de><![CDATA[Erste Seite]]></de>
-        </locale>
-        <locale name="sheet.last.page">
-<de><![CDATA[Letzte Seite]]></de>
-        </locale>
-        <locale name="sheet.back">
-<de><![CDATA[zurück]]></de>
-        </locale>
-        <locale name="sheet.next">
-<de><![CDATA[vor]]></de>
-        </locale>
-        <locale name="sheet.mobile.option">
-<de><![CDATA[Seite [from] von [max]]]></de>
-        </locale>
 
 <!-- guest author -->
         <locale name="site.settings.entry.guestAuthor.title">
@@ -469,9 +395,6 @@
         </locale>
         <locale name="site.settings.entry.guestAuthor.name">
 <de><![CDATA[Name]]></de>
-        </locale>
-        <locale name="site.settings.entry.guestAuthor.avatar">
-<de><![CDATA[Benutzerbild]]></de>
         </locale>
     </groups>
     <groups name="quiqqer/news" datatype="php,js">

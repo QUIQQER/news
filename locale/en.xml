@@ -38,20 +38,11 @@
         <locale name="admin.types.news.list">
 <en><![CDATA[News-List]]></en>
         </locale>
-        <locale name="admin.types.news.list.desc">
-<en><![CDATA[News-List]]></en>
-        </locale>
         <locale name="admin.types.news.entry">
 <en><![CDATA[News Entry]]></en>
         </locale>
-        <locale name="admin.types.news.entry.desc">
-<en><![CDATA[News]]></en>
-        </locale>
         <locale name="admin.types.news.article">
 <en><![CDATA[News Article]]></en>
-        </locale>
-        <locale name="admin.types.news.article.desc">
-<en><![CDATA[Article site type for editorial news detail pages]]></en>
         </locale>
 
 <!-- Site list settings -->
@@ -92,9 +83,6 @@
         </locale>
 
 <!-- show date -->
-        <locale name="list.showTime">
-<en><![CDATA[Show date]]></en>
-        </locale>
 
 <!-- Site entry settings -->
         <locale name="quiqqer.news.entry.settings.title">
@@ -167,51 +155,11 @@
 <en><![CDATA[Hide]]></en>
         </locale>
 
-        <locale name="settings.title">
-<en><![CDATA[News]]></en>
-        </locale>
-
-        <locale name="settings.further_news.title">
-<en><![CDATA[Further News Settings]]></en>
-        </locale>
-
-        <locale name="settings.further_news.amount.text">
-<en><![CDATA[Amount of further news]]></en>
-        </locale>
-
-        <locale name="settings.further_news.amount.description">
-<en>
-                <![CDATA[The amount of further news that are displayed on the bottom of the page before and after the current news article.]]></en>
-        </locale>
-
-        <locale name="settings.further_news.show_date.text">
-<en><![CDATA[Show date before the news title]]></en>
-        </locale>
-
-        <locale name="settings.further_news.show_time.text">
-<en><![CDATA[Show time before the news title]]></en>
-        </locale>
-
-        <locale name="list.news.by">
-<en><![CDATA[by]]></en>
-        </locale>
-        <locale name="list.news.on">
-<en><![CDATA[on]]></en>
-        </locale>
-        <locale name="list.more">
-<en><![CDATA[more]]></en>
-        </locale>
         <locale name="entry.news.by">
 <en><![CDATA[by]]></en>
         </locale>
         <locale name="entry.news.on">
 <en><![CDATA[on]]></en>
-        </locale>
-        <locale name="entry.news.prev">
-<en><![CDATA[previous newspost]]></en>
-        </locale>
-        <locale name="entry.news.next">
-<en><![CDATA[next newspost]]></en>
         </locale>
 
         <locale name="news.settings.title">
@@ -220,13 +168,6 @@
 
         <locale name="news.settings.entries.more.title">
 <en><![CDATA[More News-Entries]]></en>
-        </locale>
-
-        <locale name="news.settings.entries.more.disabled.text">
-<en><![CDATA[Don't show more news-entries]]></en>
-        </locale>
-        <locale name="news.settings.entries.more.disabled.description">
-<en><![CDATA[No navigation for more news-entries will be shown below this news-entry.]]></en>
         </locale>
 
         <locale name="news.settings.article.title">
@@ -435,21 +376,6 @@
         <locale name="quiqqer.news.settings.guestAuthor.name">
 <en><![CDATA[Name]]></en>
         </locale>
-        <locale name="sheet.first.page">
-<en><![CDATA[First page]]></en>
-        </locale>
-        <locale name="sheet.last.page">
-<en><![CDATA[Last page]]></en>
-        </locale>
-        <locale name="sheet.back">
-<en><![CDATA[back]]></en>
-        </locale>
-        <locale name="sheet.next">
-<en><![CDATA[next]]></en>
-        </locale>
-        <locale name="sheet.mobile.option">
-<en><![CDATA[page [from] of [max]]]></en>
-        </locale>
 
 <!-- guest author -->
         <locale name="site.settings.entry.guestAuthor.title">
@@ -469,9 +395,6 @@
         </locale>
         <locale name="site.settings.entry.guestAuthor.name">
 <en><![CDATA[Name]]></en>
-        </locale>
-        <locale name="site.settings.entry.guestAuthor.avatar">
-<en><![CDATA[User image]]></en>
         </locale>
     </groups>
     <groups name="quiqqer/news" datatype="php,js">

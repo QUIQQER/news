@@ -37,20 +37,11 @@
         <locale name="admin.types.news.list">
 <fr><![CDATA[Liste d’actualités]]></fr>
         </locale>
-        <locale name="admin.types.news.list.desc">
-<fr><![CDATA[Liste d’actualités]]></fr>
-        </locale>
         <locale name="admin.types.news.entry">
 <fr><![CDATA[Entrée d’actualité]]></fr>
         </locale>
-        <locale name="admin.types.news.entry.desc">
-<fr><![CDATA[Actualités]]></fr>
-        </locale>
         <locale name="admin.types.news.article">
 <fr><![CDATA[Article d’actualité]]></fr>
-        </locale>
-        <locale name="admin.types.news.article.desc">
-<fr><![CDATA[Type de page d’article pour les actualités éditoriales détaillées]]></fr>
         </locale>
 
 <!-- Site list settings -->
@@ -91,9 +82,6 @@
         </locale>
 
 <!-- show date -->
-        <locale name="list.showTime">
-<fr><![CDATA[Afficher la date]]></fr>
-        </locale>
 
 <!-- Site entry settings -->
         <locale name="quiqqer.news.entry.settings.title">
@@ -166,50 +154,11 @@
 <fr><![CDATA[Masquer]]></fr>
         </locale>
 
-        <locale name="settings.title">
-<fr><![CDATA[Actualités]]></fr>
-        </locale>
-
-        <locale name="settings.further_news.title">
-<fr><![CDATA[Paramètres des autres actualités]]></fr>
-        </locale>
-
-        <locale name="settings.further_news.amount.text">
-<fr><![CDATA[Nombre d’autres actualités]]></fr>
-        </locale>
-
-        <locale name="settings.further_news.amount.description">
-<fr><![CDATA[Nombre d’actualités précédant et suivant l’actualité en cours, affichées en bas de page.]]></fr>
-        </locale>
-
-        <locale name="settings.further_news.show_date.text">
-<fr><![CDATA[Afficher la date avant le titre de l’actualité]]></fr>
-        </locale>
-
-        <locale name="settings.further_news.show_time.text">
-<fr><![CDATA[Afficher l’heure avant le titre de l’actualité]]></fr>
-        </locale>
-
-        <locale name="list.news.by">
-<fr><![CDATA[par]]></fr>
-        </locale>
-        <locale name="list.news.on">
-<fr><![CDATA[le]]></fr>
-        </locale>
-        <locale name="list.more">
-<fr><![CDATA[plus]]></fr>
-        </locale>
         <locale name="entry.news.by">
 <fr><![CDATA[par]]></fr>
         </locale>
         <locale name="entry.news.on">
 <fr><![CDATA[le]]></fr>
-        </locale>
-        <locale name="entry.news.prev">
-<fr><![CDATA[actualité précédente]]></fr>
-        </locale>
-        <locale name="entry.news.next">
-<fr><![CDATA[actualité suivante]]></fr>
         </locale>
 
         <locale name="news.settings.title">
@@ -218,13 +167,6 @@
 
         <locale name="news.settings.entries.more.title">
 <fr><![CDATA[Autres entrées d’actualité]]></fr>
-        </locale>
-
-        <locale name="news.settings.entries.more.disabled.text">
-<fr><![CDATA[Ne pas afficher d’autres entrées d’actualité]]></fr>
-        </locale>
-        <locale name="news.settings.entries.more.disabled.description">
-<fr><![CDATA[La navigation vers d’autres entrées d’actualité n’est pas affichée sous cette entrée.]]></fr>
         </locale>
 
         <locale name="news.settings.article.title">
@@ -433,21 +375,6 @@
         <locale name="quiqqer.news.settings.guestAuthor.name">
 <fr><![CDATA[Nom]]></fr>
         </locale>
-        <locale name="sheet.first.page">
-<fr><![CDATA[Première page]]></fr>
-        </locale>
-        <locale name="sheet.last.page">
-<fr><![CDATA[Dernière page]]></fr>
-        </locale>
-        <locale name="sheet.back">
-<fr><![CDATA[précédent]]></fr>
-        </locale>
-        <locale name="sheet.next">
-<fr><![CDATA[suivant]]></fr>
-        </locale>
-        <locale name="sheet.mobile.option">
-<fr><![CDATA[Page [from] sur [max]]]></fr>
-        </locale>
 
 <!-- guest author -->
         <locale name="site.settings.entry.guestAuthor.title">
@@ -467,9 +394,6 @@
         </locale>
         <locale name="site.settings.entry.guestAuthor.name">
 <fr><![CDATA[Nom]]></fr>
-        </locale>
-        <locale name="site.settings.entry.guestAuthor.avatar">
-<fr><![CDATA[Image de l’utilisateur]]></fr>
         </locale>
     </groups>
     <groups name="quiqqer/news" datatype="php,js">

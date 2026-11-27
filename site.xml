@@ -6,9 +6,6 @@
     <types>
         <type type="types/news-list" extend="QUI\News\NewsList" icon="fa fa-list" child-navHide="1">
             <locale group="quiqqer/news" var="admin.types.news.list" />
-            <desc>
-                <locale group="quiqqer/intranet" var="admin.types.news.list.desc" />
-            </desc>
 
             <!-- extra attributes -->
             <attributes>
@@ -375,9 +372,6 @@
 
         <type type="types/news-entry" extend="QUI\News\Entry" icon="fa fa-file-text">
             <locale group="quiqqer/news" var="admin.types.news.entry" />
-            <desc>
-                <locale group="quiqqer/intranet" var="admin.types.news.entry.desc" />
-            </desc>
 
             <!-- extra attributes -->
             <attributes>
@@ -495,9 +489,6 @@
 
         <type type="types/news-article" extend="QUI\News\Entry" icon="fa fa-newspaper-o">
             <locale group="quiqqer/news" var="admin.types.news.article" />
-            <desc>
-                <locale group="quiqqer/news" var="admin.types.news.article.desc" />
-            </desc>
 
             <attributes>
                 <attribute>quiqqer.news.settings.newsArticle.layout</attribute>

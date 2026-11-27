@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<quiqqer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://www.quiqqer.com/docs/schemas/2.x/locale.xsd">
 <locales>
     <groups name="quiqqer/news" datatype="php,js">
         <locale name="package.title" context="administration">
@@ -7,6 +9,9 @@
         <locale name="package.description" html="true" context="administration">
 <pt><![CDATA[O módulo de notícias acrescenta ao QUIQQER um sistema para criar e apresentar notícias de forma apelativa. Inclui dois tipos de página com várias opções: «Lista de notícias», para apresentar as notícias de diferentes formas, e «Entrada de notícias», para redigir o conteúdo.]]></pt>
         </locale>
+    </groups>
+
+    <groups name="quiqqer/news" datatype="js">
         <locale name="quiqqer/news:types/news-entry.description" context="administration">
 <pt><![CDATA[Cria uma página para redigir uma entrada de notícias. As entradas são apresentadas na lista de notícias superior.]]></pt>
         </locale>
@@ -19,63 +24,69 @@
         <locale name="quiqqer/news:types/news-list.title" context="administration">
 <pt><![CDATA[QUIQQER - Lista de notícias]]></pt>
         </locale>
+        <locale name="quiqqer/news:types/news-article.title" context="administration">
+<pt><![CDATA[Artigo de notícias]]></pt>
+        </locale>
+        <locale name="quiqqer/news:types/news-article.description" context="administration">
+<pt><![CDATA[Tipo de página de artigo para notícias com conteúdo editorial detalhado]]></pt>
+        </locale>
     </groups>
 
     <groups name="quiqqer/news" datatype="php">
 <!-- site typ news -->
-        <locale name="admin.types.news.list" context="administration">
+        <locale name="admin.types.news.list">
 <pt><![CDATA[Lista de notícias]]></pt>
         </locale>
         <locale name="admin.types.news.list.desc">
 <pt><![CDATA[Lista de notícias]]></pt>
         </locale>
-        <locale name="admin.types.news.entry" context="administration">
+        <locale name="admin.types.news.entry">
 <pt><![CDATA[Entrada de notícias]]></pt>
         </locale>
         <locale name="admin.types.news.entry.desc">
 <pt><![CDATA[Notícias]]></pt>
         </locale>
-        <locale name="admin.types.news.article" context="administration">
+        <locale name="admin.types.news.article">
 <pt><![CDATA[Artigo de notícias]]></pt>
         </locale>
-        <locale name="admin.types.news.article.desc" context="administration">
+        <locale name="admin.types.news.article.desc">
 <pt><![CDATA[Tipo de página de artigo para notícias com conteúdo editorial detalhado]]></pt>
         </locale>
 
 <!-- Site list settings -->
-        <locale name="quiqqer.news.list.settings.title" context="administration">
+        <locale name="quiqqer.news.list.settings.title">
 <pt><![CDATA[Definições da lista de notícias]]></pt>
         </locale>
 
 <!-- defaults for new child sites -->
-        <locale name="quiqqer.news.list.settings.childrenDefaults.title" context="administration">
+        <locale name="quiqqer.news.list.settings.childrenDefaults.title">
 <pt><![CDATA[Predefinições para novas subpáginas]]></pt>
         </locale>
-        <locale name="quiqqer.news.list.settings.childrenDefaults.type" context="administration">
+        <locale name="quiqqer.news.list.settings.childrenDefaults.type">
 <pt><![CDATA[Tipo de página predefinido]]></pt>
         </locale>
-        <locale name="quiqqer.news.list.settings.childrenDefaults.type.desc" context="administration">
+        <locale name="quiqqer.news.list.settings.childrenDefaults.type.desc">
 <pt><![CDATA[Tipo de página pré-selecionado ao criar uma subpágina. Se ficar vazio, é utilizada a predefinição do tipo de página.]]></pt>
         </locale>
-        <locale name="quiqqer.news.list.settings.childrenDefaults.layout" context="administration">
+        <locale name="quiqqer.news.list.settings.childrenDefaults.layout">
 <pt><![CDATA[Disposição predefinida]]></pt>
         </locale>
-        <locale name="quiqqer.news.list.settings.childrenDefaults.layout.desc" context="administration">
+        <locale name="quiqqer.news.list.settings.childrenDefaults.layout.desc">
 <pt><![CDATA[Disposição pré-selecionada ao criar uma subpágina. Se ficar vazio, é utilizada a disposição predefinida.]]></pt>
         </locale>
 
 <!-- max site -->
-        <locale name="quiqqer.news.list.settings.max" context="administration">
+        <locale name="quiqqer.news.list.settings.max">
 <pt><![CDATA[Número de notícias por página]]></pt>
         </locale>
 
 <!-- News template -->
-        <locale name="list.template" context="administration">
+        <locale name="list.template">
 <pt><![CDATA[Disposição]]></pt>
         </locale>
 
 <!-- show author -->
-        <locale name="list.showCreator" context="administration">
+        <locale name="list.showCreator">
 <pt><![CDATA[Mostrar autor]]></pt>
         </locale>
 
@@ -85,73 +96,73 @@
         </locale>
 
 <!-- Site entry settings -->
-        <locale name="quiqqer.news.entry.settings.title" context="administration">
+        <locale name="quiqqer.news.entry.settings.title">
 <pt><![CDATA[Definições da entrada de notícias]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator">
 <pt><![CDATA[Autor e data]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator.default" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator.default">
 <pt><![CDATA[Utilizar as predefinições]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator.showAll" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator.showAll">
 <pt><![CDATA[Mostrar autor e data]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator.showCreator" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator.showCreator">
 <pt><![CDATA[Mostrar apenas o autor]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator.showDate" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator.showDate">
 <pt><![CDATA[Mostrar apenas a data]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.entry.dateAndCreator.hide" context="administration">
+        <locale name="quiqqer.settings.news.entry.dateAndCreator.hide">
 <pt><![CDATA[Ocultar]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.pinned" context="administration">
+        <locale name="quiqqer.settings.news.pinned">
 <pt><![CDATA[Afixada]]></pt>
         </locale>
-        <locale name="quiqqer.settings.news.pinned.description" context="administration">
+        <locale name="quiqqer.settings.news.pinned.description">
 <pt><![CDATA[As entradas afixadas aparecem antes das restantes nas listas de notícias.]]></pt>
         </locale>
 
-        <locale name="quiqqer.news.article.settings.title" context="administration">
+        <locale name="quiqqer.news.article.settings.title">
 <pt><![CDATA[Definições do artigo de notícias]]></pt>
         </locale>
 
-        <locale name="quiqqer.news.settings.newsArticle.layout" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.layout">
 <pt><![CDATA[Disposição]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.newsArticle.layout.projectDefault" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.layout.projectDefault">
 <pt><![CDATA[Predefinição do projeto]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.newsArticle.layout.default" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.layout.default">
 <pt><![CDATA[Predefinido]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.newsArticle.layout.imageFirst" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.layout.imageFirst">
 <pt><![CDATA[Imagem do cabeçalho primeiro]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.newsArticle.headerImage" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.headerImage">
 <pt><![CDATA[Imagem do cabeçalho]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.newsArticle.headerImage.description" context="administration">
+        <locale name="quiqqer.news.settings.newsArticle.headerImage.description">
 <pt><![CDATA[Imagem opcional do cabeçalho. Se ficar vazia, é utilizada a imagem da página.]]></pt>
         </locale>
 
-        <locale name="quiqqer.news.settings.meta.visibility" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility">
 <pt><![CDATA[Autor e data]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.meta.visibility.default" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility.default">
 <pt><![CDATA[Predefinido]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.meta.visibility.showAll" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility.showAll">
 <pt><![CDATA[Mostrar autor e data]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.meta.visibility.showAuthor" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility.showAuthor">
 <pt><![CDATA[Mostrar apenas o autor]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.meta.visibility.showDate" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility.showDate">
 <pt><![CDATA[Mostrar apenas a data]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.meta.visibility.hide" context="administration">
+        <locale name="quiqqer.news.settings.meta.visibility.hide">
 <pt><![CDATA[Ocultar]]></pt>
         </locale>
 
@@ -188,10 +199,10 @@
         <locale name="list.more">
 <pt><![CDATA[mais]]></pt>
         </locale>
-        <locale name="entry.news.by" context="frontend">
+        <locale name="entry.news.by">
 <pt><![CDATA[por]]></pt>
         </locale>
-        <locale name="entry.news.on" context="frontend">
+        <locale name="entry.news.on">
 <pt><![CDATA[em]]></pt>
         </locale>
         <locale name="entry.news.prev">
@@ -201,11 +212,11 @@
 <pt><![CDATA[notícia seguinte]]></pt>
         </locale>
 
-        <locale name="news.settings.title" context="administration">
+        <locale name="news.settings.title">
 <pt><![CDATA[Entradas de notícias]]></pt>
         </locale>
 
-        <locale name="news.settings.entries.more.title" context="administration">
+        <locale name="news.settings.entries.more.title">
 <pt><![CDATA[Mais entradas de notícias]]></pt>
         </locale>
 
@@ -216,210 +227,210 @@
 <pt><![CDATA[Não é apresentada a navegação para outras entradas de notícias abaixo desta entrada.]]></pt>
         </locale>
 
-        <locale name="news.settings.article.title" context="administration">
+        <locale name="news.settings.article.title">
 <pt><![CDATA[Artigo de notícias]]></pt>
         </locale>
-        <locale name="news.settings.article.defaultLayout.text" context="administration">
+        <locale name="news.settings.article.defaultLayout.text">
 <pt><![CDATA[Disposição predefinida]]></pt>
         </locale>
-        <locale name="news.settings.article.defaultLayout.description" context="administration">
+        <locale name="news.settings.article.defaultLayout.description">
 <pt><![CDATA[Define a disposição predefinida dos artigos de notícias quando não foi selecionada uma na página.]]></pt>
         </locale>
-        <locale name="news.settings.article.showMoreNews.text" context="administration">
+        <locale name="news.settings.article.showMoreNews.text">
 <pt><![CDATA[Mostrar mais entradas de notícias]]></pt>
         </locale>
-        <locale name="news.settings.article.showMoreNews.description" context="administration">
+        <locale name="news.settings.article.showMoreNews.description">
 <pt><![CDATA[Mostra ou oculta, por predefinição, a navegação para outras entradas abaixo dos artigos de notícias.]]></pt>
         </locale>
 
-        <locale name="news.settings.article.layout.default.title" context="administration">
+        <locale name="news.settings.article.layout.default.title">
 <pt><![CDATA[Artigo de notícias: disposição predefinida]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.default.option" context="administration">
+        <locale name="news.settings.article.layout.default.option">
 <pt><![CDATA[Predefinido]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFirst.title" context="administration">
+        <locale name="news.settings.article.layout.imageFirst.title">
 <pt><![CDATA[Artigo de notícias: imagem do cabeçalho primeiro]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFirst.option" context="administration">
+        <locale name="news.settings.article.layout.imageFirst.option">
 <pt><![CDATA[Imagem do cabeçalho primeiro]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.sectionGap.text" context="administration">
+        <locale name="news.settings.article.layout.sectionGap.text">
 <pt><![CDATA[Espaçamento entre secções]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.sectionGap.description" context="administration">
+        <locale name="news.settings.article.layout.sectionGap.description">
 <pt><![CDATA[Controla o espaçamento vertical entre as secções principais do artigo de notícias.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.titleSize.text" context="administration">
+        <locale name="news.settings.article.layout.titleSize.text">
 <pt><![CDATA[Tamanho da letra do título]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.titleSize.description" context="administration">
+        <locale name="news.settings.article.layout.titleSize.description">
 <pt><![CDATA[Define o tamanho do título principal do artigo de notícias.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.centerHeader.text" context="administration">
+        <locale name="news.settings.article.layout.centerHeader.text">
 <pt><![CDATA[Centrar o título e a descrição]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.centerHeader.description" context="administration">
+        <locale name="news.settings.article.layout.centerHeader.description">
 <pt><![CDATA[Centra o título, as categorias e a descrição breve no cabeçalho da disposição predefinida.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageMaxHeight.text" context="administration">
+        <locale name="news.settings.article.layout.headerImageMaxHeight.text">
 <pt><![CDATA[Altura máxima da imagem do cabeçalho (px)]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageMaxHeight.description" context="administration">
+        <locale name="news.settings.article.layout.headerImageMaxHeight.description">
 <pt><![CDATA[Limita a altura da imagem do cabeçalho. Se ficar vazio, é utilizada a apresentação predefinida.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFit.text" context="administration">
+        <locale name="news.settings.article.layout.imageFit.text">
 <pt><![CDATA[Ajuste da imagem do cabeçalho]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFit.description" context="administration">
+        <locale name="news.settings.article.layout.imageFit.description">
 <pt><![CDATA[Controla como a imagem do cabeçalho é apresentada dentro da largura e altura disponíveis.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFit.cover" context="administration">
+        <locale name="news.settings.article.layout.imageFit.cover">
 <pt><![CDATA[Preencher a área e recortar a imagem (cover)]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageFit.contain" context="administration">
+        <locale name="news.settings.article.layout.imageFit.contain">
 <pt><![CDATA[Mostrar a imagem completa sem recortar (contain)]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageWidthMode.text" context="administration">
+        <locale name="news.settings.article.layout.imageWidthMode.text">
 <pt><![CDATA[Largura da imagem do cabeçalho]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageWidthMode.description" context="administration">
+        <locale name="news.settings.article.layout.imageWidthMode.description">
 <pt><![CDATA[Define a largura da área da imagem do cabeçalho.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageWidthMode.auto" context="administration">
+        <locale name="news.settings.article.layout.imageWidthMode.auto">
 <pt><![CDATA[Automático]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageWidthMode.content" context="administration">
+        <locale name="news.settings.article.layout.imageWidthMode.content">
 <pt><![CDATA[Largura do conteúdo da página]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.imageWidthMode.custom" context="administration">
+        <locale name="news.settings.article.layout.imageWidthMode.custom">
 <pt><![CDATA[Largura definida]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageMaxWidth.text" context="administration">
+        <locale name="news.settings.article.layout.headerImageMaxWidth.text">
 <pt><![CDATA[Largura máxima da imagem do cabeçalho (px)]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageMaxWidth.description" context="administration">
+        <locale name="news.settings.article.layout.headerImageMaxWidth.description">
 <pt><![CDATA[Só é utilizado se estiver selecionada «Largura definida» para a largura da imagem.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageBlurBackground.text" context="administration">
+        <locale name="news.settings.article.layout.headerImageBlurBackground.text">
 <pt><![CDATA[Criar um fundo de cor a partir da imagem do cabeçalho]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerImageBlurBackground.description" context="administration">
+        <locale name="news.settings.article.layout.headerImageBlurBackground.description">
 <pt><![CDATA[Adiciona uma versão desfocada da imagem do cabeçalho como camada de fundo para criar um fundo de cor a condizer atrás da imagem principal.]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerBackground.text" context="administration">
+        <locale name="news.settings.article.layout.headerBackground.text">
 <pt><![CDATA[Cor de fundo atrás da imagem do cabeçalho]]></pt>
         </locale>
-        <locale name="news.settings.article.layout.headerBackground.description" context="administration">
+        <locale name="news.settings.article.layout.headerBackground.description">
 <pt><![CDATA[Visível quando não é gerado um fundo de cor a partir da imagem do cabeçalho.]]></pt>
         </locale>
-        <locale name="news.settings.article.size.small" context="administration">
+        <locale name="news.settings.article.size.small">
 <pt><![CDATA[Pequeno]]></pt>
         </locale>
-        <locale name="news.settings.article.size.normal" context="administration">
+        <locale name="news.settings.article.size.normal">
 <pt><![CDATA[Normal (predefinido)]]></pt>
         </locale>
-        <locale name="news.settings.article.size.large" context="administration">
+        <locale name="news.settings.article.size.large">
 <pt><![CDATA[Grande]]></pt>
         </locale>
-        <locale name="news.settings.article.size.extraLarge" context="administration">
+        <locale name="news.settings.article.size.extraLarge">
 <pt><![CDATA[Muito grande]]></pt>
         </locale>
-        <locale name="news.settings.article.scale.muchSmaller" context="administration">
+        <locale name="news.settings.article.scale.muchSmaller">
 <pt><![CDATA[Muito mais pequeno]]></pt>
         </locale>
-        <locale name="news.settings.article.scale.smaller" context="administration">
+        <locale name="news.settings.article.scale.smaller">
 <pt><![CDATA[Mais pequeno]]></pt>
         </locale>
-        <locale name="news.settings.article.scale.normal" context="administration">
+        <locale name="news.settings.article.scale.normal">
 <pt><![CDATA[Normal (predefinido)]]></pt>
         </locale>
-        <locale name="news.settings.article.scale.larger" context="administration">
+        <locale name="news.settings.article.scale.larger">
 <pt><![CDATA[Maior]]></pt>
         </locale>
-        <locale name="news.settings.article.scale.muchLarger" context="administration">
+        <locale name="news.settings.article.scale.muchLarger">
 <pt><![CDATA[Muito maior]]></pt>
         </locale>
 
-        <locale name="news.settings.entry.title" context="administration">
+        <locale name="news.settings.entry.title">
 <pt><![CDATA[Entrada de notícias]]></pt>
         </locale>
-        <locale name="news.settings.entry.showCreator.text" context="administration">
+        <locale name="news.settings.entry.showCreator.text">
 <pt><![CDATA[Mostrar autor]]></pt>
         </locale>
-        <locale name="news.settings.entry.showDate.text" context="administration">
+        <locale name="news.settings.entry.showDate.text">
 <pt><![CDATA[Mostrar data]]></pt>
         </locale>
-        <locale name="news.settings.entry.showTitle.text" context="administration">
+        <locale name="news.settings.entry.showTitle.text">
 <pt><![CDATA[Mostrar título]]></pt>
         </locale>
-        <locale name="news.settings.entry.showDescription.text" context="administration">
+        <locale name="news.settings.entry.showDescription.text">
 <pt><![CDATA[Mostrar descrição breve]]></pt>
         </locale>
 
-        <locale name="news.settings.entries.more.amount.text" context="administration">
+        <locale name="news.settings.entries.more.amount.text">
 <pt><![CDATA[Número de entradas de notícias adicionais]]></pt>
         </locale>
-        <locale name="news.settings.entries.more.amount.description" context="administration">
+        <locale name="news.settings.entries.more.amount.description">
 <pt><![CDATA[Número de entradas anteriores e posteriores à atual apresentadas no fim da página.]]></pt>
         </locale>
 
-        <locale name="news.settings.entries.more.show_creator.text" context="administration">
+        <locale name="news.settings.entries.more.show_creator.text">
 <pt><![CDATA[Mostrar autor]]></pt>
         </locale>
 
-        <locale name="news.settings.entries.more.show_date.text" context="administration">
+        <locale name="news.settings.entries.more.show_date.text">
 <pt><![CDATA[Mostrar a data antes da entrada de notícias]]></pt>
         </locale>
 
-        <locale name="news.settings.entries.more.show_time.text" context="administration">
+        <locale name="news.settings.entries.more.show_time.text">
 <pt><![CDATA[Mostrar a hora antes da entrada de notícias]]></pt>
         </locale>
 
-        <locale name="entry.news.nav.title" context="frontend">
+        <locale name="entry.news.nav.title">
 <pt><![CDATA[Mais notícias:]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.title" context="administration">
+        <locale name="quiqqer.news.settings.more.title">
 <pt><![CDATA[Mais notícias]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.enabled" context="administration">
+        <locale name="quiqqer.news.settings.more.enabled">
 <pt><![CDATA[Mostrar mais notícias]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.amount" context="administration">
+        <locale name="quiqqer.news.settings.more.amount">
 <pt><![CDATA[Número de notícias adicionais]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.amount.description" context="administration">
+        <locale name="quiqqer.news.settings.more.amount.description">
 <pt><![CDATA[Número de notícias anteriores e posteriores ao artigo atual a apresentar.]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.showDate" context="administration">
+        <locale name="quiqqer.news.settings.more.showDate">
 <pt><![CDATA[Mostrar data]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.showTime" context="administration">
+        <locale name="quiqqer.news.settings.more.showTime">
 <pt><![CDATA[Mostrar hora]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.template" context="administration">
+        <locale name="quiqqer.news.settings.more.template">
 <pt><![CDATA[Modelo]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.more.template.default" context="administration">
+        <locale name="quiqqer.news.settings.more.template.default">
 <pt><![CDATA[Predefinido]]></pt>
         </locale>
 
-        <locale name="quiqqer.news.settings.guestAuthor.title" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.title">
 <pt><![CDATA[Notícias: autor convidado]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.guestAuthor.enable" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.enable">
 <pt><![CDATA[Ativar autor convidado]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.guestAuthor.enable.description" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.enable.description">
 <pt><![CDATA[Se estiver ativa, o autor convidado é apresentado como autor da notícia.]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.guestAuthor.quiqqerUser" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.quiqqerUser">
 <pt><![CDATA[Utilizador]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.guestAuthor.quiqqerUser.description" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.quiqqerUser.description">
 <pt><![CDATA[Se não existir um utilizador no sistema, preenche o campo «Nome» abaixo.]]></pt>
         </locale>
-        <locale name="quiqqer.news.settings.guestAuthor.name" context="administration">
+        <locale name="quiqqer.news.settings.guestAuthor.name">
 <pt><![CDATA[Nome]]></pt>
         </locale>
         <locale name="sheet.first.page">
@@ -439,22 +450,22 @@
         </locale>
 
 <!-- guest author -->
-        <locale name="site.settings.entry.guestAuthor.title" context="administration">
+        <locale name="site.settings.entry.guestAuthor.title">
 <pt><![CDATA[Notícias: autor convidado]]></pt>
         </locale>
-        <locale name="site.settings.entry.guestAuthor.enable" context="administration">
+        <locale name="site.settings.entry.guestAuthor.enable">
 <pt><![CDATA[Ativar autor convidado]]></pt>
         </locale>
-        <locale name="site.settings.entry.guestAuthor.enable.description" context="administration">
+        <locale name="site.settings.entry.guestAuthor.enable.description">
 <pt><![CDATA[Se estiver ativa, o autor convidado é apresentado como autor da entrada de notícias.]]></pt>
         </locale>
-        <locale name="site.settings.entry.guestAuthor.quiqqerUser" context="administration">
+        <locale name="site.settings.entry.guestAuthor.quiqqerUser">
 <pt><![CDATA[Utilizador]]></pt>
         </locale>
-        <locale name="site.settings.entry.guestAuthor.quiqqerUser.description" context="administration">
+        <locale name="site.settings.entry.guestAuthor.quiqqerUser.description">
 <pt><![CDATA[Se não existir um utilizador no sistema, preenche o campo «Nome» abaixo.]]></pt>
         </locale>
-        <locale name="site.settings.entry.guestAuthor.name" context="administration">
+        <locale name="site.settings.entry.guestAuthor.name">
 <pt><![CDATA[Nome]]></pt>
         </locale>
         <locale name="site.settings.entry.guestAuthor.avatar">
@@ -468,41 +479,45 @@
         <locale name="brick.author.description" context="administration">
             <pt><![CDATA[Apresenta o autor da entrada ou do artigo de notícias atual num cartão de autor. Adequado para áreas de conteúdo e barras laterais; os autores convidados são geridos nas definições da página.]]></pt>
         </locale>
-        <locale name="brick.author.layout" context="administration">
+    </groups>
+
+    <groups name="quiqqer/news" datatype="php">
+        <locale name="brick.author.layout">
             <pt><![CDATA[Disposição]]></pt>
         </locale>
-        <locale name="brick.author.layout.left" context="administration">
+        <locale name="brick.author.layout.left">
             <pt><![CDATA[Imagem à esquerda]]></pt>
         </locale>
-        <locale name="brick.author.layout.top" context="administration">
+        <locale name="brick.author.layout.top">
             <pt><![CDATA[Imagem em cima – tudo centrado]]></pt>
         </locale>
-        <locale name="brick.author.layout.topLeft" context="administration">
+        <locale name="brick.author.layout.topLeft">
             <pt><![CDATA[Imagem em cima – tudo alinhado à esquerda]]></pt>
         </locale>
-        <locale name="brick.author.layout.topTextLeft" context="administration">
+        <locale name="brick.author.layout.topTextLeft">
             <pt><![CDATA[Imagem em cima – texto alinhado à esquerda]]></pt>
         </locale>
-        <locale name="brick.author.layout.description" context="administration">
+        <locale name="brick.author.layout.description">
             <pt><![CDATA[Escolhe a disposição do cartão de autor. Com «Imagem em cima – texto alinhado à esquerda», a imagem, o nome e as informações adicionais permanecem centrados; apenas a descrição fica alinhada à esquerda. «Compacto» apresenta uma imagem pequena ao lado do nome e a descrição por baixo.]]></pt>
         </locale>
-        <locale name="brick.author.layout.compact" context="administration">
+        <locale name="brick.author.layout.compact">
             <pt><![CDATA[Compacto]]></pt>
         </locale>
-        <locale name="brick.author.initialsBackground" context="administration">
+        <locale name="brick.author.initialsBackground">
             <pt><![CDATA[Cor de fundo das iniciais]]></pt>
         </locale>
-        <locale name="brick.author.initialsColor" context="administration">
+        <locale name="brick.author.initialsColor">
             <pt><![CDATA[Cor do texto das iniciais]]></pt>
         </locale>
-        <locale name="guestAuthor.avatar" context="administration">
+        <locale name="guestAuthor.avatar">
             <pt><![CDATA[Imagem do autor convidado introduzido manualmente]]></pt>
         </locale>
-        <locale name="guestAuthor.description" context="administration">
+        <locale name="guestAuthor.description">
             <pt><![CDATA[Descrição breve do autor convidado introduzido manualmente (texto simples)]]></pt>
         </locale>
-        <locale name="guestAuthor.additionalInfo" context="administration">
+        <locale name="guestAuthor.additionalInfo">
             <pt><![CDATA[Informações adicionais sobre o autor convidado introduzido manualmente]]></pt>
         </locale>
     </groups>
 </locales>
+</quiqqer>
